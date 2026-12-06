@@ -1,4 +1,4 @@
-from app.informes import resumen_inventario
+from app.informes import resumen_inventario, productos_bajo_stock
 
 prod1 = {
     "nombre": "Mouse Redragon Centrophorus II",
@@ -22,3 +22,10 @@ productos = [prod1, prod2, prod3]
 
 def test_resumen_inventario():
     assert ['Mouse Redragon Centrophorus II | 15 uds | 382.50 USD', 'Teclado Mecánico SMC - 1C | 8 uds | 360.00 USD'] == resumen_inventario(productos)
+
+
+def test_productos_bajo_stock_en_el_limite():
+    assert ["Teclado Mecánico SMC - 1C"] == productos_bajo_stock(productos, 8)
+
+def test_productos_bajo_stock_omite_agotados():
+    assert ["Mouse Redragon Centrophorus II", "Teclado Mecánico SMC - 1C"] == productos_bajo_stock(productos, 100)
