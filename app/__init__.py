@@ -22,7 +22,7 @@ def create_app():
     db.init_app(app)
 
     # NUEVO: Inicialización del gestor de tokens
-    jwt = JWTManager(app)
+    JWTManager(app)
 
     # --- Importamos y registramos el Blueprint de productos.py ---
     from .rutas.productos import productos_bp

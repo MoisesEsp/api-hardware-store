@@ -1,4 +1,4 @@
-from app.informes import resumen_inventario, productos_bajo_stock
+from app.informes import productos_bajo_stock, resumen_inventario
 
 prod1 = {
     "nombre": "Mouse Redragon Centrophorus II",

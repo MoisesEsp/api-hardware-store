@@ -1,7 +1,7 @@
-from flask import Blueprint, blueprints, request, jsonify
-from sqlalchemy import Identity
-from werkzeug.security import check_password_hash
+from flask import Blueprint, jsonify, request
 from flask_jwt_extended import create_access_token
+from werkzeug.security import check_password_hash
+
 from app.modelos import Usuario
 
 auth_bp = Blueprint('auth', __name__)

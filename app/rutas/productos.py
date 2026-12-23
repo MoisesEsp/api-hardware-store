@@ -1,6 +1,7 @@
 from flask import Blueprint, jsonify, request
-from app.modelos import db,Categoria, Producto
 from flask_jwt_extended import jwt_required
+
+from app.modelos import Categoria, Producto, db
 
 # Inicializamos el Blueprint
 productos_bp = Blueprint('productos', __name__)
