@@ -1,9 +1,10 @@
 import os
-from flask import Flask
-from dotenv import load_dotenv
-from flask_jwt_extended import JWTManager
-from .modelos import db
 
+from dotenv import load_dotenv
+from flask import Flask
+from flask_jwt_extended import JWTManager
+
+from .modelos import db
 
 load_dotenv()
 
